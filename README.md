@@ -19,9 +19,9 @@
 </p>
 
 <p align="center">
-  I'm Michael, a Data Science &amp; AI major (Math minor) at the University of Miami. I like turning messy data into clear answers and building tools I actually want to use.
-  Right now I'm working on a Valorant VOD coaching app (YOLOv8 + the Claude API), a workout app called PYL, and a Raspberry Pi smart mirror for my dorm.
-  I've also interned at Quantbot Ventures in New York, reviewing startups and pitching to the investment committee.
+  I'm Michael, a Data Science &amp; AI major at the University of Miami who's passionate about technology and building things.
+  Outside of class, I'm always working on side projects, including PYL (a workout app), an LSTM stock price predictor, and a video game AI coach based on a CNN object detection model.
+  I've also interned at Quantbot Ventures in New York, where I reviewed startups and pitched to the investment committee.
 </p>
 
 <h2 align="center">Tech Stack</h2>
