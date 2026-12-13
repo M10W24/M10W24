@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="804" height="92" viewBox="0 0 804 92" role="img" aria-label="Hi there, I'm Michael">
+  <style>
+    @font-face { font-family: "ArchivoX"; src: url(data:font/woff2;base64,d09GMgABAAAAAAXUABAAAAAACxgAAAV4AAIAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgXAcKgZgP1NUQVRaAIEMEQgKiDyGWwE2AiQDQAsiAAQgBYRCByAMBxv7CFGUUc7DIb4qsI1xS/ZGn2RD9xFDRNulHeRCr0uPC2VLs7rcTpvX/Jgp5DGzmR1OJPh/9O+/tZO8j5wByQ6sqI4qmvnVdBDv4Nw2PD0jVsUjJ9HU0sXnF+0NHr6O9v7udpyecdHFYRPdHp0iWeNhnicUaTswTmcdMrKgKDlJPt/c/gFpUvHKI5EaKZIIbRWrMyGZyW30P8A77D/uJ/9aYIFE6cSmA55gvxtGh1foQAY8oHHR2hqbJjxeg8nUyZAoTjke8i5dWzeB/zkEsgEARyQbEYjKqcNNOpxeQDqOjjmQBECSJKDD+JCDBhCQwMngRPVIDgE4BRQjjslJcta3eQIOeOD0UgHDYBUZAACA5O0JnMRdxief2h6I40uQxmSTg5jA8UCDWrPMkTzwgiBdStqSJSuoRG4WcHhI1/zr0IL7+LYA27rd6Ecdv0Fc/kTPxWUP/pQyL89IaiDMtQ8QwA3dWaAUTySDB/l4UI07jYs9KFi48WII2s3TKSyCkyaPEgTQiOUAIqjr1wGe46IoAALgUFyjbX/BIoAicvGiUiqqprMzncmGMKG4JjFM7sT00EfobpwZNVTmsJl0MqnATxHVpJxAcgEoBXJDS4BeAEBI6CTOkLUk2UqlOjm4ikf6AAk18hXKDrOUkT0sRGVDqgNWnL3/XtuOWHm5FxvIh+hXl8sk7mm3w4OYIfu6TjAW2jbSeovn3ZbwZx8jq5tHJrcfIz4E70Ys77qwSmaNw5TJedMisYXSgVtPtyvSFnpmVWVQQhmekkW8L69X6r2NVR13T7mtZKsoi+LCkO25GbaNauoxfEj21Up1yGw5zy1lzk7dIqOu61cbQ+q2jK5kDFuYzFj727l6kOqWSSiWclBeN9MggTc6rmswo9WSKBtomGjVgjV27Pf9dey2UlR2VlE6dAA0el5det5fxMt7x/0vEhp6Pj0zX9+Rb9cacPULRHqrY/29BenQdFQIb0H+yACBg9+b6DZ+MUHgIThWQQDWJGywquyKoirqugnsbUg/NEOPMAeVtDkZcgmuQkSM9cr5wv3y2A0NVKcIbwSZOGpNDLe0BkklHDGpzWJFwCbhpd2caNlsAglMVOT0KECJBTUqOsU5cefxjQpB+mkMHrIylrIXtNSNvGJjI+wU9llVNineETjVvryMlbtMOj2gysLa5JzjXZKuLLxRzi7OlfuTQlSlEWZ+ePmUbsVl9d3F0mh3LRDE35ulYoJD3ADFrVPXaP3XycFl4isu6WUge8pENRBnTM8ZeM6GB8hGOac5J0aEU0LsJFkoEoZwVsg8LX5TMp+Bh1g1SvmMPMXFs4Ub7IRp2BTHi6Qi8zzYHTZYqLWom3xY1lffFn0GBJiuD4OMrsaNomh7VsCsWWJR7CQb12u5hP7mAfnrdCGjEl/4rI7Suko6x7TzslS+l+3hAVj5J+C0aSnbm5E5m31DZP8S4NG/eAfgRbsHCp0qW6JdFpDGARD+odTvAAoowGKm5kq5mOZPhhJbTWUf5PBKlMh8VMoClMsUmoUtKKWXmsCibBSNJLahyWIH5Myl1UPLcFR2B5GpZALHQfKkmuM8J4eHPK+Bx40hjJdSJGi5aSqFeJ4gWwwBT8SYgERiFq8wuSKeV4RssQWKYvxdGBN8hRDi8sSG6qhlzKX0cyI2tA4BU46HpIShXkICZjPFoCVilhCKNJWKDYr5Ihs11TQR+v6qhGFuLIFZ6InhEEMiMtNPwWdbPLT1aBLbaC/n03EWm2WoDUpnIh5srsR1b6G1Gmqppbamejq72JNLps/0ZWM3sgMK+OysUAR1cEOFipNLTqWwIV/la41+IdYrUIWUToY9QG8Iij4IrGnLKC2ZZirzIknWL7AdAA==) format("woff2"); }
+    .t { font-family: "ArchivoX", "Arial Black", sans-serif; font-size: 54px; fill: #5BDC8F; letter-spacing: -0.02em; }
+    .hand { font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; font-size: 50px; transform-box: fill-box; transform-origin: 70% 80%; animation: wave 2.4s ease-in-out infinite; }
+    @keyframes wave {
+      0%, 60%, 100% { transform: rotate(0deg); }
+      10% { transform: rotate(14deg); }
+      20% { transform: rotate(-8deg); }
+      30% { transform: rotate(14deg); }
+      40% { transform: rotate(-4deg); }
+      50% { transform: rotate(10deg); }
+    }
+  </style>
+  <text class="t" x="288.1" y="66" text-anchor="end">Hi there</text>
+  <text class="hand" x="329.1" y="64" text-anchor="middle">👋</text>
+  <text class="t" x="362.1" y="66" text-anchor="start">, I'm Michael</text>
+</svg>
