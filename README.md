@@ -54,5 +54,5 @@
 <br>
 
 <p align="center">
-  <img src="footer.svg" alt="Built with love in Coral Gables" width="380">
+  <img src="footer.svg" alt="" width="380">
 </p>
